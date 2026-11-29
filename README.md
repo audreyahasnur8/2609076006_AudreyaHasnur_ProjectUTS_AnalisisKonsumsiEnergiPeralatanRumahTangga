@@ -56,7 +56,7 @@ Dalam Teknik Elektro, energi listrik dihitung dari daya dikali lama pemakaian (E
 Karena itu dibuat program yang dapat mencatat beberapa peralatan beserta daya dan lama pemakaiannya, menghitung energi harian dan bulanan, memperkirakan biaya listrik, dan menunjukkan alat yang paling boros. Hasilnya juga dikelompokkan menjadi konsumsi rendah, sedang, atau tinggi.
 
 
-## Algoritma
+# Algoritma
 
 Data masukan berupa pilihan menu, nama peralatan, daya (Watt), lama pemakaian (jam per hari), dan tarif listrik (Rp per kWh).
 
@@ -88,6 +88,7 @@ Langkah-langkahnya sebagai berikut:
 12. Jika pilihan bukan 6, kembali ke langkah 3.
 13. Selesai.
 
+# FLowchart
 <img width="887" height="520" alt="image" src="https://github.com/user-attachments/assets/ab2d9a15-2768-4663-93f4-2cfe1ea24e00" />
 
 
